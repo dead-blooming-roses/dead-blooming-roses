@@ -1,6 +1,7 @@
+
+<p align="center"> wip (tryna figure out)
 <p align="center"> rose/rosie < (only oomfs can call me)
 <p align="center"> minor (turning 14)
-<p align="center"> wip (tryna figure out)
 <p align="center"> straight/aroace/bi-curious (i like girls)
   
 <p align="center"> she/they . fleur/fleurs or flower/flowers (neopros)
