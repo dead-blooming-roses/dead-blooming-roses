@@ -6,4 +6,4 @@ uhm.. im aroace + bi towards lesbian, uhhh.. i have speech/fluency issues
 
 im sensitive when it comes to getting warned if i accidentally did smth wrong whoops im deeply sorry for dat
 
-18+ or minors that are like 11 dni, unless close friends
+18+ dni & 12 dni unless close
