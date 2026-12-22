@@ -8,4 +8,4 @@ uhhh.. i have speech/fluency issues so i might not understand advanced words or 
 
 im sensitive when it comes to getting warned if i accidentally did smth wrong whoops im deeply sorry for dat
 
-18+ dni & 12 dni unless close
+18+ dni & <12 dni unless close
