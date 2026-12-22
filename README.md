@@ -6,6 +6,6 @@ uhm.. i'm aroace/bicurious + questioning and non-binary using neopronouns,
 
 uhhh.. i have speech/fluency issues so i might not understand advanced words or thinking about what word i wanna use to communicate.
 
-im sensitive when it comes to getting warned if i accidentally did smth wrong whoops im deeply sorry for dat
+im sensitive when it comes to getting warned if i accidentally did smth wrong whoops im deeply sorry for dat, i also have lack of empathy and kinda selective.. maybe?
 
 18+ dni & <12 dni unless close
