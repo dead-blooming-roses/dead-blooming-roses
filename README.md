@@ -11,7 +11,10 @@ im sensitive when it comes to getting warned if i accidentally did smth wrong wh
 <details>
 <summary>dni list haha</summary>
 ghostface kins, 18+ & <12 users (unless close)
+
 any yumeshippers, heavily toxic/rude people
+
 users that are in problematic fandoms/problematic users
+
 pdfs/creeps/racist etc.
 </details> 
