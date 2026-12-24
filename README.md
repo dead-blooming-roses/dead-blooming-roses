@@ -1,6 +1,6 @@
 hi call me rosie if ur my oomf im a minor turning 14 next year
 
-and uhhh what else.. ah yes i like drawing, play pt and writing..
+and uhhh what else.. ah yes i like drawing, play pt and writing, and horror movies.. ESPECIALLY SCREAM!!! I LOVE GHOSTFACE!!!
 
 uhm.. i'm aroace/bicurious + questioning and non-binary using neopronouns,
 
