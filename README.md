@@ -9,14 +9,14 @@ uhhh.. i have speech/fluency issues so i might not understand advanced words or 
 im sensitive when it comes to getting warned if i accidentally did smth wrong whoops im deeply sorry for dat, i also have lack of empathy and kinda selective.. maybe?
   
 <details>
-<summary>dni list haha</summary>
+<summary>dni list</summary>
   
-ghostface kins, 18+ & <12 users (unless close)
+basic dni criteria
   
-any yumeshippers, heavily toxic/rude people
+ghostface kins, any types of yumeshippers, pdfs/creeps/racists,
   
-users that are in problematic fandoms/problematic users
-  
-pdfs/creeps/racist etc.
+heavily toxic/rude people, users that are in problematic fandoms,
 
+or just problematic themselves, or both.
+  
 </details> 
