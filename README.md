@@ -9,3 +9,4 @@ uhhh.. i have speech/fluency issues so i might not understand advanced words or 
 im sensitive when it comes to getting warned if i accidentally did smth wrong whoops im deeply sorry for dat, i also have lack of empathy and kinda selective.. maybe?
 
 18+ & <12 dni unless close
+ghostface kins ur on THIN ICE :/.
