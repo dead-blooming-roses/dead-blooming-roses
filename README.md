@@ -20,3 +20,5 @@ heavily toxic/rude people, users that are in problematic fandoms,
 or just problematic themselves, or both.
   
 </details> 
+
+i like my ghostface being shipped with others (that aren't a self-inserts lols)
